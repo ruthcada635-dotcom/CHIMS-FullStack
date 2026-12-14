@@ -1,0 +1,17 @@
+CHIMS - Barangay Lupi Community Health Information Management System
+
+This package contains the complete project source from the supplied CHIMS-FullStack-READY archive.
+The uploaded source had a successful Vite production build reported by the user.
+
+IMPORTANT SECURITY NOTE
+The original server/.env file has intentionally not been included. Create server/.env using server/.env.example and enter your own database connection details and a new JWT secret. Do not share your real .env file.
+
+SETUP
+1. Install Node.js (version 20 or newer).
+2. Open this folder in VS Code.
+3. In the project root, run: npm run install:all
+4. Configure server/.env based on server/.env.example.
+5. Configure client/.env if needed, based on client/.env.example.
+6. Start the backend and frontend using the scripts listed in the root package.json / README.md.
+
+The node_modules and generated client/dist folders are omitted to keep the archive smaller. Dependencies can be restored with npm run install:all.
